@@ -9,6 +9,7 @@ format:
   typst:
     toc: true
     toc-depth: 3
+    citeproc: true
 bibliography: references.bib
 execute:
   echo: false
